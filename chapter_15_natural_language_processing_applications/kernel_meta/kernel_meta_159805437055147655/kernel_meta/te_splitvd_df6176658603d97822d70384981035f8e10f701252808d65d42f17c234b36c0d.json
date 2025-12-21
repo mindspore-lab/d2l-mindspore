@@ -1,0 +1,18 @@
+{
+    "binFileName":"te_splitvd_df6176658603d97822d70384981035f8e10f701252808d65d42f17c234b36c0d",
+    "binFileSuffix":".o",
+    "blockDim":2,
+    "coreType":"VectorCore",
+    "deterministic":"ignore",
+    "intercoreSync":0,
+    "kernelName":"te_splitvd_df6176658603d97822d70384981035f8e10f701252808d65d42f17c234b36c0d__kernel0",
+    "magic":"RT_DEV_BINARY_MAGIC_ELF_AIVEC",
+    "memoryStamping":[],
+    "opParaSize":0,
+    "parameters":[
+        null,
+        null,
+        null
+    ],
+    "sha256":"f50145ae06d297d5c46f890961d98d9268f0efed7bcf9e5bc98888d519b412f2"
+}

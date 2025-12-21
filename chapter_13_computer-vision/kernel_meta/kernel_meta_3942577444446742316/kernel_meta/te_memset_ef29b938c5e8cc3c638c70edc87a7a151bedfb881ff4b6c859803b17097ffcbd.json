@@ -1,0 +1,17 @@
+{
+    "binFileName":"te_memset_ef29b938c5e8cc3c638c70edc87a7a151bedfb881ff4b6c859803b17097ffcbd",
+    "binFileSuffix":".o",
+    "blockDim":44,
+    "coreType":"VectorCore",
+    "deterministic":"ignore",
+    "intercoreSync":0,
+    "kernelName":"te_memset_ef29b938c5e8cc3c638c70edc87a7a151bedfb881ff4b6c859803b17097ffcbd__kernel0",
+    "magic":"RT_DEV_BINARY_MAGIC_ELF_AIVEC",
+    "memoryStamping":[],
+    "opParaSize":0,
+    "parameters":[
+        null,
+        null
+    ],
+    "sha256":"0e3c707bd66c434f2b9a48c48762df3e32a2f7d6beb8bdd72ab4fdf017c8dd77"
+}

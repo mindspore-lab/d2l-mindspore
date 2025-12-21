@@ -1,0 +1,19 @@
+{
+    "binFileName":"te_isnan_761ae3f9c30f1b8eff34e864ac3e97f2908e7446939d0f5d9a56e06bde9eee78",
+    "binFileSuffix":".o",
+    "blockDim":1,
+    "coreType":"VectorCore",
+    "deterministic":"ignore",
+    "intercoreSync":0,
+    "kernelName":"te_isnan_761ae3f9c30f1b8eff34e864ac3e97f2908e7446939d0f5d9a56e06bde9eee78__kernel0",
+    "magic":"RT_DEV_BINARY_MAGIC_ELF_AIVEC",
+    "memoryStamping":[
+        -1
+    ],
+    "opParaSize":72,
+    "parameters":[
+        null,
+        null
+    ],
+    "sha256":"b0fdf3819a2d8467dee22f19eccc0aa0391640830482e31d287dc9b8dbaeb4e2"
+}

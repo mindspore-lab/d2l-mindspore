@@ -1,0 +1,22 @@
+{
+    "binFileName":"te_maxpoolgrad_064e3fbeb9e21326718e18a3a7f5b7698176823820eb539b409e0c213be268c6",
+    "binFileSuffix":".o",
+    "blockDim":43,
+    "coreType":"VectorCore",
+    "deterministic":"ignore",
+    "intercoreSync":0,
+    "kernelName":"te_maxpoolgrad_064e3fbeb9e21326718e18a3a7f5b7698176823820eb539b409e0c213be268c6__kernel0",
+    "magic":"RT_DEV_BINARY_MAGIC_ELF_AIVEC",
+    "memoryStamping":[],
+    "opParaSize":0,
+    "parameters":[
+        null,
+        null,
+        null,
+        {
+            "dtype":"float32",
+            "init_value":0.0
+        }
+    ],
+    "sha256":"54e24e3c10fd681c1bbdceef1701185ef42af9a8bc11d2ee914c0bd3434c06d8"
+}

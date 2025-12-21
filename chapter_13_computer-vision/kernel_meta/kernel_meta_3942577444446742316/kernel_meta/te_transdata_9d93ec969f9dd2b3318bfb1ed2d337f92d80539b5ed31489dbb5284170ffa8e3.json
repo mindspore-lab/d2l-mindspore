@@ -1,0 +1,17 @@
+{
+    "binFileName":"te_transdata_9d93ec969f9dd2b3318bfb1ed2d337f92d80539b5ed31489dbb5284170ffa8e3",
+    "binFileSuffix":".o",
+    "blockDim":48,
+    "coreType":"VectorCore",
+    "deterministic":"ignore",
+    "intercoreSync":0,
+    "kernelName":"te_transdata_9d93ec969f9dd2b3318bfb1ed2d337f92d80539b5ed31489dbb5284170ffa8e3__kernel0",
+    "magic":"RT_DEV_BINARY_MAGIC_ELF_AIVEC",
+    "memoryStamping":[],
+    "opParaSize":0,
+    "parameters":[
+        null,
+        null
+    ],
+    "sha256":"8b283a1a71c4804a58ca908d7970cd56d7eea04a76802d0fb7c9084c9a8f579c"
+}

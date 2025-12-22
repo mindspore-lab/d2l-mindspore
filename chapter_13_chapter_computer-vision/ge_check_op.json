@@ -1,0 +1,49 @@
+{
+    "graph_id": 14,
+    "op": [
+        {
+            "error_type": "infer_shape_error",
+            "input0": {
+                "data_type": "DT_INT32",
+                "layout": "NCHW",
+                "shape": [
+                    4
+                ]
+            },
+            "input1": {
+                "data_type": "DT_FLOAT",
+                "layout": "NCHW",
+                "shape": [
+                    21,
+                    21,
+                    64,
+                    64
+                ]
+            },
+            "input2": {
+                "data_type": "DT_FLOAT",
+                "layout": "NCHW",
+                "shape": [
+                    32,
+                    21,
+                    10,
+                    15
+                ]
+            },
+            "name": "Conv2DBackpropInput15",
+            "output0": {
+                "data_type": "DT_FLOAT",
+                "layout": "NCHW",
+                "shape": [
+                    32,
+                    21,
+                    288,
+                    448
+                ]
+            },
+            "reason": "InferShapeFailed!",
+            "type": "Conv2DBackpropInput"
+        }
+    ],
+    "session_id": 14
+}

@@ -1,0 +1,17 @@
+{
+    "binFileName":"te_dilation_958db0c6aba165998d3116b15a83fb7f5ee7ca97e4519c5d11541cacf3a9c904",
+    "binFileSuffix":".o",
+    "blockDim":48,
+    "coreType":"VectorCore",
+    "deterministic":"ignore",
+    "intercoreSync":0,
+    "kernelName":"te_dilation_958db0c6aba165998d3116b15a83fb7f5ee7ca97e4519c5d11541cacf3a9c904__kernel0",
+    "magic":"RT_DEV_BINARY_MAGIC_ELF_AIVEC",
+    "memoryStamping":[],
+    "opParaSize":0,
+    "parameters":[
+        null,
+        null
+    ],
+    "sha256":"920ba3a46f3a2129db5f5009f595ca1a4f933d291cb52bb1fd808e48bed19e88"
+}
